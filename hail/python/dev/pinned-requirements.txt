@@ -113,7 +113,7 @@ executing==2.3.0
     #   stack-data
 fastjsonschema==2.22.2
     # via nbformat
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
