@@ -114,7 +114,7 @@ numpy==2.5.4
     #   -c batch/../hail/python/dev/pinned-requirements.txt
     #   -c batch/../hail/python/pinned-requirements.txt
     #   pandas
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   -c batch/../gear/pinned-requirements.txt
     #   google-api-core
